@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 // ============================================================================
-// DETERMINISTIC 1080x1920 @ 120FPS FULL HD MP4 RENDERER (PORTABLE)
+// DETERMINISTIC 1080x1920 @ 60FPS FULL HD MP4 RENDERER (PORTABLE)
 // Drives headless Chromium (WebGL2) frame-by-frame via window.__seek(t)
 // and pipes lossless PNG frames directly into FFmpeg (Rec.709, CRF 14, AAC 320k).
 //
 // Env Vars / CLI:
 //   STUDIO_URL   default: http://127.0.0.1:4174/?capture=1
 //   AUDIO_WAV    default: ./assets/edit.wav
-//   OUTPUT_MP4   default: ./output_vscode_120fps_fhd.mp4
-//   FPS          default: 120
+//   OUTPUT_MP4   default: ./output_vscode_60fps_fhd.mp4
+//   FPS          default: 60
 //   DURATION     optional override (otherwise read from window.webContentStudio.meta.duration)
 // ============================================================================
 
@@ -20,11 +20,11 @@ import { spawn, spawnSync } from 'node:child_process';
 const CWD = process.cwd();
 const WIDTH = Number(process.env.WIDTH || 1080);
 const HEIGHT = Number(process.env.HEIGHT || 1920);
-const FPS = Number(process.env.FPS || 120);
+const FPS = Number(process.env.FPS || 60);
 
 const URL = process.env.STUDIO_URL || 'http://127.0.0.1:4174/?capture=1';
 const AUDIO_WAV = path.resolve(process.env.AUDIO_WAV || path.join(CWD, 'assets/edit.wav'));
-const OUTPUT_MP4 = path.resolve(process.env.OUTPUT_MP4 || path.join(CWD, 'output_vscode_120fps_fhd.mp4'));
+const OUTPUT_MP4 = path.resolve(process.env.OUTPUT_MP4 || path.join(CWD, 'output_vscode_60fps_fhd.mp4'));
 
 await fs.access(AUDIO_WAV);
 await fs.rm(OUTPUT_MP4, { force: true });
@@ -113,7 +113,7 @@ try {
   const meta = JSON.parse(probe.stdout);
   const v = meta.streams.find((s) => s.codec_type === 'video');
   const a = meta.streams.find((s) => s.codec_type === 'audio');
-  console.log('=== VERIFIED 120FPS MASTER EXPORT ===');
+  console.log('=== VERIFIED 60FPS MASTER EXPORT ===');
   console.log({
     output: OUTPUT_MP4,
     sizeMB: (Number(meta.format.size) / 1048576).toFixed(2),
