@@ -1,0 +1,239 @@
+{
+  "language": "id",
+  "words": [
+    {
+      "word": "Aku",
+      "t0": 1.41,
+      "t1": 1.76,
+      "clamped": true
+    },
+    {
+      "word": "nunggu",
+      "t0": 1.76,
+      "t1": 3.52,
+      "clamped": false
+    },
+    {
+      "word": "Mbukak",
+      "t0": 4.38,
+      "t1": 5.18,
+      "clamped": false
+    },
+    {
+      "word": "lawang",
+      "t0": 5.18,
+      "t1": 6.12,
+      "clamped": false
+    },
+    {
+      "word": "atimu",
+      "t0": 6.12,
+      "t1": 7.74,
+      "clamped": false
+    },
+    {
+      "word": "Kanggo",
+      "t0": 7.74,
+      "t1": 9.2,
+      "clamped": false
+    },
+    {
+      "word": "aku",
+      "t0": 9.2,
+      "t1": 11.48,
+      "clamped": false
+    },
+    {
+      "word": "Maju",
+      "t0": 12.28,
+      "t1": 12.98,
+      "clamped": false
+    },
+    {
+      "word": "wedi",
+      "t0": 12.98,
+      "t1": 13.42,
+      "clamped": false
+    },
+    {
+      "word": "yen",
+      "t0": 13.42,
+      "t1": 13.62,
+      "clamped": false
+    },
+    {
+      "word": "ra",
+      "t0": 13.62,
+      "t1": 14.08,
+      "clamped": false
+    },
+    {
+      "word": "dadi",
+      "t0": 14.08,
+      "t1": 15.7,
+      "clamped": false
+    },
+    {
+      "word": "Mundur",
+      "t0": 15.7,
+      "t1": 16.25,
+      "clamped": false
+    },
+    {
+      "word": "mengko",
+      "t0": 16.25,
+      "t1": 16.84,
+      "clamped": false
+    },
+    {
+      "word": "mesti",
+      "t0": 16.84,
+      "t1": 17.46,
+      "clamped": false
+    },
+    {
+      "word": "getun",
+      "t0": 17.46,
+      "t1": 18.44,
+      "clamped": false
+    },
+    {
+      "word": "Rapenak",
+      "t0": 18.92,
+      "t1": 19.74,
+      "clamped": false
+    },
+    {
+      "word": "rapenak",
+      "t0": 19.74,
+      "t1": 20.98,
+      "clamped": false
+    },
+    {
+      "word": "Rasane",
+      "t0": 20.98,
+      "t1": 23.04,
+      "clamped": false
+    },
+    {
+      "word": "ra",
+      "t0": 23.04,
+      "t1": 23.5,
+      "clamped": false
+    },
+    {
+      "word": "penak",
+      "t0": 23.5,
+      "t1": 24.08,
+      "clamped": false
+    },
+    {
+      "word": "Rino",
+      "t0": 24.08,
+      "t1": 25.94,
+      "clamped": false
+    },
+    {
+      "word": "wengi",
+      "t0": 25.94,
+      "t1": 27.3,
+      "clamped": false
+    },
+    {
+      "word": "tansah",
+      "t0": 27.3,
+      "t1": 28.28,
+      "clamped": false
+    },
+    {
+      "word": "kethok-kethoken",
+      "t0": 28.28,
+      "t1": 30.36,
+      "clamped": false
+    },
+    {
+      "word": "Marang",
+      "t0": 30.36,
+      "t1": 31.18,
+      "clamped": false
+    },
+    {
+      "word": "sliramu,",
+      "t0": 31.18,
+      "t1": 32.5,
+      "clamped": false
+    },
+    {
+      "word": "Dahlia",
+      "t0": 32.52,
+      "t1": 33.4,
+      "clamped": false
+    },
+    {
+      "word": "Kembangku",
+      "t0": 34.1,
+      "t1": 35.42,
+      "clamped": false
+    },
+    {
+      "word": "Dahlia",
+      "t0": 35.56,
+      "t1": 37.7,
+      "clamped": false
+    },
+    {
+      "word": "Panyuwunku",
+      "t0": 37.7,
+      "t1": 39.44,
+      "clamped": false
+    },
+    {
+      "word": "mugo",
+      "t0": 39.68,
+      "t1": 40.28,
+      "clamped": false
+    },
+    {
+      "word": "gandeng",
+      "t0": 40.28,
+      "t1": 41.62,
+      "clamped": false
+    },
+    {
+      "word": "tanganmu",
+      "t0": 41.62,
+      "t1": 42.74,
+      "clamped": false
+    },
+    {
+      "word": "Nganti",
+      "t0": 42.74,
+      "t1": 43.45,
+      "clamped": false
+    },
+    {
+      "word": "tekane",
+      "t0": 43.45,
+      "t1": 44.66,
+      "clamped": false
+    },
+    {
+      "word": "matiku",
+      "t0": 44.66,
+      "t1": 45.82,
+      "clamped": false
+    },
+    {
+      "word": "Dahlia",
+      "t0": 46.42,
+      "t1": 47.78,
+      "clamped": false
+    },
+    {
+      "word": "sayangku",
+      "t0": 47.78,
+      "t1": 49.12,
+      "clamped": false
+    }
+  ]
+}
